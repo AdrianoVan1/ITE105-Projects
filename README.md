@@ -15,5 +15,5 @@ I like computers, music, art and games. I am just a beginner currently in coding
 - [Activity03](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/meth.java)
 ---
 ### FINALS 💻
-- [Activity01](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/Dimensions.java)
-- [Activity02](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/Dimensions.java)
+- [Activity01](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/Tempt.md)
+- [Activity02](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/Tempt.md)
