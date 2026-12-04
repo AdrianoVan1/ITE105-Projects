@@ -8,7 +8,7 @@ I like computers, music, art and games. I am just a beginner currently in coding
 - Still Learning....
 
 
-# PROJECTS <marquee>⭐</marquee>
+# PROJECTS ⭐
 ### MIDTERMS 🍨
 - [Activity01](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/Dimensions.java)
 - [Activity02](https://github.com/AdrianoVan1/ITE105-Projects/blob/main/MIDTERM%20ACTS/twoD.java)
